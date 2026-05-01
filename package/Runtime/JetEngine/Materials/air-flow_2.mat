@@ -12,7 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+<<<<<<< Updated upstream
   version: 7
+=======
+  version: 10
+>>>>>>> Stashed changes
 --- !u!21 &2100000
 Material:
   serializedVersion: 8
@@ -32,6 +36,7 @@ Material:
   - _ALPHABLEND_ON
   - _BUILTIN_ALPHABLEND_ON
   - _DISABLE_SSR_TRANSPARENT
+  - _EMISSION
   - _ENABLE_FOG_ON_TRANSPARENT
   - _VERTEX_COLORS_ON
   m_LightmapFlags: 6
@@ -46,6 +51,10 @@ Material:
   - TransparentBackface
   - RayTracingPrepass
   - DepthOnly
+<<<<<<< Updated upstream
+=======
+  - MOTIONVECTORS
+>>>>>>> Stashed changes
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
@@ -149,6 +158,7 @@ Material:
     - _CastShadows: 1
     - _Cull: 0
     - _DstBlend: 10
+    - _DstBlendAlpha: 10
     - _IRIDESCENCE: 0
     - _NormalMapFormatXYZ: 0
     - _OverrideSurfaceMode: 0
@@ -158,6 +168,7 @@ Material:
     - _SHEEN: 0
     - _SPECULAR: 0
     - _SrcBlend: 5
+    - _SrcBlendAlpha: 1
     - _Surface: 1
     - _TEXTURE_TRANSFORM: 0
     - _VERTEX_COLORS: 1
@@ -226,6 +237,7 @@ Material:
     - sheenColorFactor: {r: 0, g: 0, b: 0, a: 0}
     - specularColorFactor: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!114 &4659689392628584421
 MonoBehaviour:
   m_ObjectHideFlags: 11

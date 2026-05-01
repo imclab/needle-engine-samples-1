@@ -24,13 +24,21 @@ Material:
   m_Shader: {fileID: -6465566751694194690, guid: 478ce3626be7a5f4ea58d6b13f05a2e4, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
+<<<<<<< Updated upstream
   m_ValidKeywords: []
+=======
+  m_ValidKeywords:
+  - _SURFACE_TYPE_TRANSPARENT
+>>>>>>> Stashed changes
   m_InvalidKeywords:
   - _ALPHABLEND_ON
   - _BUILTIN_ALPHABLEND_ON
   - _DISABLE_SSR_TRANSPARENT
   - _ENABLE_FOG_ON_TRANSPARENT
+<<<<<<< Updated upstream
   - _SURFACE_TYPE_TRANSPARENT
+=======
+>>>>>>> Stashed changes
   - _VERTEX_COLORS_ON
   m_LightmapFlags: 6
   m_EnableInstancingVariants: 0

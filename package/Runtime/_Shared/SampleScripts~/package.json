@@ -3,9 +3,14 @@
   "version": "1.0.0",
   "dependencies": {},
   "peerDependencies": {
+<<<<<<< Updated upstream
 	  "@needle-tools/engine": "4.8.1",
 	  "three": "npm:@needle-tools/three@0.169.16",
 	  "@needle-tools/materialx": "latest"
+=======
+	  "@needle-tools/engine": "4.11.5",
+	  "three": "npm:@needle-tools/three@0.169.11"
+>>>>>>> Stashed changes
 	},
   "devDependencies": {
 	  "@types/three": "0.169.0"

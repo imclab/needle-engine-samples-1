@@ -25,7 +25,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+<<<<<<< Updated upstream
   version: 7
+=======
+  version: 10
+>>>>>>> Stashed changes
 --- !u!21 &2100000
 Material:
   serializedVersion: 8
@@ -34,12 +38,19 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Inverted Skybox
+<<<<<<< Updated upstream
   m_Shader: {fileID: -6465566751694194690, guid: 478ce3626be7a5f4ea58d6b13f05a2e4, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
   - _RECEIVE_SHADOWS_OFF
   - _VOLUME_TRANSMISSION_OFF
+=======
+  m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+>>>>>>> Stashed changes
   m_InvalidKeywords: []
   m_LightmapFlags: 0
   m_EnableInstancingVariants: 0
@@ -48,7 +59,11 @@ Material:
   stringTagMap:
     RenderType: Opaque
   disabledShaderPasses:
+<<<<<<< Updated upstream
   - SHADOWCASTER
+=======
+  - MOTIONVECTORS
+>>>>>>> Stashed changes
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
@@ -175,6 +190,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+<<<<<<< Updated upstream
     - _ANISOTROPY: 0
     - _AlphaClip: 0
     - _AlphaToMask: 0
@@ -189,6 +205,11 @@ Material:
     - _BUILTIN_ZTest: 4
     - _BUILTIN_ZWrite: 1
     - _BUILTIN_ZWriteControl: 0
+=======
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+>>>>>>> Stashed changes
     - _Blend: 0
     - _BlendModePreserveSpecular: 1
     - _BumpScale: 1
@@ -227,7 +248,11 @@ Material:
     - _VOLUME_ON: 0
     - _VOLUME_TRANSMISSION: 0
     - _WorkflowMode: 1
+<<<<<<< Updated upstream
     - _ZTest: 4
+=======
+    - _XRMotionVectorsPass: 1
+>>>>>>> Stashed changes
     - _ZWrite: 1
     - _ZWriteControl: 0
     - alphaCutoff: -0.5
@@ -293,3 +318,4 @@ Material:
     - sheenColorFactor: {r: 0, g: 0, b: 0, a: 0}
     - specularColorFactor: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1
